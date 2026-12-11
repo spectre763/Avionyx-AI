@@ -1,0 +1,75 @@
+
+> avionyx-ai@1.0.0 test
+> node --test tests/*.test.mjs
+
+TAP version 13
+# Subtest: AI endpoint protects API key, validates request, and allowlists tools
+ok 1 - AI endpoint protects API key, validates request, and allowlists tools
+  ---
+  duration_ms: 2.332807
+  type: 'test'
+  ...
+# Subtest: flight KPI denominators, signed delays, reconciliation, counts
+ok 2 - flight KPI denominators, signed delays, reconciliation, counts
+  ---
+  duration_ms: 27.639613
+  type: 'test'
+  ...
+# Subtest: row cap and missing header
+ok 3 - row cap and missing header
+  ---
+  duration_ms: 11.204759
+  type: 'test'
+  ...
+# Subtest: quoted CSV including escaped quote
+ok 4 - quoted CSV including escaped quote
+  ---
+  duration_ms: 1.031269
+  type: 'test'
+  ...
+# Subtest: duplicates reviewed, not removed; no data is synthesized
+ok 5 - duplicates reviewed, not removed; no data is synthesized
+  ---
+  duration_ms: 1.247229
+  type: 'test'
+  ...
+# Subtest: blank causes and legitimate early flights
+ok 6 - blank causes and legitimate early flights
+  ---
+  duration_ms: 0.880035
+  type: 'test'
+  ...
+# Subtest: invalid flags or HHMM rejected; missing arrival excluded
+ok 7 - invalid flags or HHMM rejected; missing arrival excluded
+  ---
+  duration_ms: 0.734298
+  type: 'test'
+  ...
+# Subtest: chronological holdout excludes future labels from training
+ok 8 - chronological holdout excludes future labels from training
+  ---
+  duration_ms: 2.621175
+  type: 'test'
+  ...
+# Subtest: assistant uses computed data and unsupported question is honest
+ok 9 - assistant uses computed data and unsupported question is honest
+  ---
+  duration_ms: 1.541104
+  type: 'test'
+  ...
+# Subtest: malformed CSV, invalid headers and no accepted rows fail clearly
+ok 10 - malformed CSV, invalid headers and no accepted rows fail clearly
+  ---
+  duration_ms: 2.413177
+  type: 'test'
+  ...
+1..10
+# tests 10
+# suites 0
+# pass 10
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 141.552689
+PASS: empty state, real engine via inline worker adapter, upload, navigation, assistant, export, reset, mobile layout (inline harness)

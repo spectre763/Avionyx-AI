@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+node_modules/
+.vercel/
+__pycache__/
+*.pyc
+*.sqlite
+*.db
+*.parquet
+*.csv
+*.zip
+!tests/fixtures/*.csv
+.spark-warehouse/
